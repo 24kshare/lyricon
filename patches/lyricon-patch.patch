@@ -3857,10 +3857,10 @@ index dc14ae7..3264811 100644
  }
 diff --git a/xposed/src/main/kotlin/io/github/proify/lyricon/xposed/systemui/lyric/CapsuleOverlay.kt b/xposed/src/main/kotlin/io/github/proify/lyricon/xposed/systemui/lyric/CapsuleOverlay.kt
 new file mode 100644
-index 0000000..d4fb8ca
+index 0000000..9c5a33c
 --- /dev/null
 +++ b/xposed/src/main/kotlin/io/github/proify/lyricon/xposed/systemui/lyric/CapsuleOverlay.kt
-@@ -0,0 +1,941 @@
+@@ -0,0 +1,942 @@
 +/*
 + * Copyright 2026 Proify, Tomakino
 + * Licensed under the Apache License, Version 2.0
@@ -4129,7 +4129,7 @@ index 0000000..d4fb8ca
 +        isSelected = true
 +        alpha = StatusBarLyric.NEIGHBOR_ALPHA
 +        visibility = View.GONE
-+        setPadding(0, 1.dp.toInt(), 0, 1.dp.toInt())
++        setPadding(0, 1.dp, 0, 1.dp)
 +    }
 +
 +    /** 建窗并显示。设置从外部（SystemUIHooker 读取的 prefs）传入。 */
@@ -4367,8 +4367,9 @@ index 0000000..d4fb8ca
 +
 +    /** 同步上下两行的字号与颜色（字号随当前句按比例缩放） */
 +    private fun applyNeighborStyle() {
++        val fontScale = context.resources.configuration.fontScale
 +        val basePx = lyricView.capsuleTextSizePx().takeIf { it > 0f }
-+            ?: (14f * context.resources.displayMetrics.scaledDensity)
++            ?: (14f * context.resources.displayMetrics.density * fontScale)
 +        val sizePx = basePx * StatusBarLyric.NEIGHBOR_TEXT_SIZE_RATIO
 +        val color = lyricView.capsuleTextColor
 +        listOf(prevView, nextView).forEach { view ->
