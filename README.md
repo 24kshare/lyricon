@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tomakino/lyricon/releases"><img src="https://img.shields.io/github/v/release/tomakino/lyricon?style=flat&color=blue" alt="Version"></a>
-  <a href="https://github.com/tomakino/lyricon/releases"><img src="https://img.shields.io/github/downloads/tomakino/lyricon/total?style=flat&color=orange" alt="Downloads"></a>
-  <a href="https://github.com/tomakino/lyricon/commits"><img src="https://img.shields.io/github/last-commit/tomakino/lyricon?style=flat" alt="Last Commit"></a>
-  <a href="https://github.com/tomakino/lyricon/blob/main/LICENSE"><img src="https://img.shields.io/github/license/tomakino/lyricon?style=flat" alt="License"></a>
+  <a href="https://github.com/24kshare/lyricon/releases"><img src="https://img.shields.io/github/v/release/24kshare/lyricon?style=flat&color=blue" alt="Version"></a>
+  <a href="https://github.com/24kshare/lyricon/releases"><img src="https://img.shields.io/github/downloads/24kshare/lyricon/total?style=flat&color=orange" alt="Downloads"></a>
+  <a href="https://github.com/24kshare/lyricon/commits"><img src="https://img.shields.io/github/last-commit/24kshare/lyricon?style=flat" alt="Last Commit"></a>
+  <a href="https://github.com/24kshare/lyricon/blob/main/LICENSE"><img src="https://img.shields.io/github/license/24kshare/lyricon?style=flat" alt="License"></a>
 </p>
 
 <p align="center">
