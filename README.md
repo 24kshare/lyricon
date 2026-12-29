@@ -33,6 +33,8 @@
 - 🎤 **歌词展示** — 支持逐字歌词、翻译显示及对唱模式。
 - 🧩 **模块化设计** — 通过独立插件系统，支持扩展不同播放器的歌词源。
 - 🎨 **视觉自定义** — 支持调整字体样式、Logo 显示、坐标偏移及动画效果。
+- **SuperLyric 歌词源接入** — 一个模块支持多个音乐软件，复用词幕的繁简转换、翻译与动画流水线；设置中可切换「使用 SuperLyric 歌词源」推荐打开，直连获取更好体验。
+- **胶囊模式** — 新增胶囊悬浮歌词与真实频谱。
 
 ---
 
@@ -71,6 +73,11 @@
 ## 👥 贡献者
 
 [![Contributors](https://contrib.rocks/image?repo=tomakino/lyricon)](https://github.com/tomakino/lyricon/graphs/contributors)
+
+---
+
+## 协议与源码
+- 本分支以 Apache-2.0 提供，保留上游版权与 `LICENSE`；依赖 `com.github.HChenX:SuperLyricApi:4.0`（LGPL-2.1，按 §6 声明并允许重链接）。
 
 ---
 
